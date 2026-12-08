@@ -2,7 +2,7 @@
 
 *Centralized Log Collection, Detection and Investigation using Wazuh*
 
-![SOC architecture](home-soc-lab-security-monitoring-architecture.png)
+![SOC Architecture Diagram](home-soc-lab-security-monitoring-architecture.png)
 
 ## Environment
 Windows 11 (physical host) → Oracle VirtualBox 7.2 → OPNsense VM, Ubuntu Server VM (`ubuntu-wazuh`, 192.168.1.132), Kali Linux VM (172.16.50.10).
